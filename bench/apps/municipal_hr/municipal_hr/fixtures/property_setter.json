@@ -1,0 +1,32 @@
+[
+ {
+  "doctype": "Property Setter",
+  "doctype_or_field": "DocField",
+  "doc_type": "Leave Application",
+  "field_name": "status",
+  "property": "options",
+  "property_type": "Text",
+  "value": "Draft\nApplied\nRecommended\nOpen\nApproved\nRejected\nWithdrawn\nCancelled",
+  "name": "Leave Application-status-options"
+ },
+ {
+  "doctype": "Property Setter",
+  "doctype_or_field": "DocField",
+  "doc_type": "Leave Application",
+  "field_name": "status",
+  "property": "default",
+  "property_type": "Text",
+  "value": "Draft",
+  "name": "Leave Application-status-default"
+ },
+ {
+  "doctype": "Property Setter",
+  "doctype_or_field": "DocField",
+  "doc_type": "Print Format",
+  "field_name": "pdf_generator",
+  "property": "options",
+  "property_type": "Text",
+  "value": "wkhtmltopdf\nchrome",
+  "name": "Print Format-pdf_generator-options"
+ }
+]

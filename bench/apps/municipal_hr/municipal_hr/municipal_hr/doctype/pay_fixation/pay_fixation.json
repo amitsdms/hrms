@@ -1,0 +1,140 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-07-20 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "employee",
+  "employee_name",
+  "fixation_date",
+  "column_break_1",
+  "promotion_order",
+  "section_break_from",
+  "from_level",
+  "from_cell",
+  "old_basic",
+  "column_break_to",
+  "to_level",
+  "to_cell",
+  "new_basic"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "PF-.YYYY.-",
+   "reqd": 1
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "fixation_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Fixation Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "promotion_order",
+   "fieldtype": "Link",
+   "label": "Promotion Order",
+   "options": "Promotion Order"
+  },
+  {
+   "fieldname": "section_break_from",
+   "fieldtype": "Section Break",
+   "label": "Pay Fixation"
+  },
+  {
+   "fieldname": "from_level",
+   "fieldtype": "Int",
+   "label": "From Level",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "from_cell",
+   "fieldtype": "Int",
+   "label": "From Cell",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "old_basic",
+   "fieldtype": "Currency",
+   "label": "Old Basic",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_to",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "to_level",
+   "fieldtype": "Int",
+   "label": "To Level",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "to_cell",
+   "fieldtype": "Int",
+   "label": "To Cell",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "new_basic",
+   "fieldtype": "Currency",
+   "label": "New Basic",
+   "read_only": 1
+  }
+ ],
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-07-20 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Municipal HR",
+ "name": "Pay Fixation",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

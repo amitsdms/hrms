@@ -1,0 +1,16 @@
+{
+ "align_labels_right": 0,
+ "css": "@page{size:A4;margin:15mm}.payslip-header{text-align:center;margin-bottom:16px;font-family:'Noto Sans Devanagari',sans-serif}.payslip-table{width:100%;border-collapse:collapse;font-size:12px;margin-bottom:12px}.payslip-table th,.payslip-table td{border:1px solid #444;padding:6px 8px}.payslip-table th{background:#f0f0f0;text-align:left}.payslip-total{font-weight:bold}.payslip-sign{margin-top:40px;display:flex;justify-content:space-between}",
+ "disabled": 0,
+ "doc_type": "Salary Slip",
+ "doctype": "Print Format",
+ "html": "<div class=\"payslip-header\">\n  <h3>{{ frappe.db.get_single_value('Municipal HR Settings', 'corporation_name_mr') or '' }}</h3>\n  <div style=\"font-size:11px;color:#555\">{{ frappe.db.get_single_value('Municipal HR Settings', 'corporation_name_en') or '' }}</div>\n  <h4>वेतन चिठ्ठी / Pay Slip — {{ doc.month }}/{{ doc.fiscal_year }}</h4>\n</div>\n\n<table class=\"payslip-table\">\n  <tr><td><strong>कर्मचारी / Employee</strong></td><td>{{ doc.employee_name }}</td>\n      <td><strong>पद / Designation</strong></td><td>{{ doc.designation or '' }}</td></tr>\n  <tr><td><strong>विभाग / Department</strong></td><td>{{ doc.department or '' }}</td>\n      <td><strong>उपस्थिती दिवस / Payment Days</strong></td><td>{{ doc.payment_days }}</td></tr>\n</table>\n\n<table class=\"payslip-table\">\n  <thead><tr><th>जमा / Earnings</th><th>रक्कम / Amount</th><th>वजावट / Deductions</th><th>रक्कम / Amount</th></tr></thead>\n  <tbody>\n    {% set max_rows = [doc.earnings|length, doc.deductions|length]|max %}\n    {% for i in range(max_rows) %}\n    <tr>\n      <td>{{ doc.earnings[i].salary_component if i < doc.earnings|length else '' }}</td>\n      <td>{{ doc.earnings[i].amount if i < doc.earnings|length else '' }}</td>\n      <td>{{ doc.deductions[i].salary_component if i < doc.deductions|length else '' }}</td>\n      <td>{{ doc.deductions[i].amount if i < doc.deductions|length else '' }}</td>\n    </tr>\n    {% endfor %}\n    <tr class=\"payslip-total\">\n      <td>एकूण जमा / Gross Pay</td><td>{{ doc.gross_pay }}</td>\n      <td>एकूण वजावट / Total Deduction</td><td>{{ doc.total_deduction }}</td>\n    </tr>\n  </tbody>\n</table>\n\n<table class=\"payslip-table\">\n  <tr class=\"payslip-total\"><td>निव्वळ वेतन / Net Pay</td><td colspan=\"3\">₹ {{ doc.net_pay }}</td></tr>\n</table>\n\n<div class=\"payslip-sign\">\n  <div>कर्मचारी स्वाक्षरी / Employee Signature</div>\n  <div>अधिकृत स्वाक्षरी / Authorised Signature</div>\n</div>\n",
+ "line_breaks": 0,
+ "module": "Municipal HR",
+ "name": "Municipal Payslip",
+ "print_format_builder": 0,
+ "print_format_type": "Jinja",
+ "raw_printing": 0,
+ "standard": "Yes",
+ "pdf_generator": "chrome"
+}

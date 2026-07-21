@@ -1,0 +1,15 @@
+[
+ {
+  "doctype": "Holiday List",
+  "name": "Maharashtra 2026",
+  "holiday_list_name": "Maharashtra 2026",
+  "from_date": "2026-01-01",
+  "to_date": "2026-12-31",
+  "holidays": [
+   {"doctype": "Holiday", "holiday_date": "2026-01-26", "description": "Republic Day / प्रजासत्ताक दिन", "weekly_off": 0},
+   {"doctype": "Holiday", "holiday_date": "2026-05-01", "description": "Maharashtra Din / महाराष्ट्र दिन", "weekly_off": 0},
+   {"doctype": "Holiday", "holiday_date": "2026-08-15", "description": "Independence Day / स्वातंत्र्य दिन", "weekly_off": 0},
+   {"doctype": "Holiday", "holiday_date": "2026-10-02", "description": "Gandhi Jayanti / गांधी जयंती", "weekly_off": 0}
+  ]
+ }
+]

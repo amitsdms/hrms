@@ -1,0 +1,67 @@
+{
+	"common": {
+		"appName": "महानगरपालिका एचआर पोर्टल",
+		"loading": "लोड होत आहे...",
+		"submit": "सादर करा",
+		"cancel": "रद्द करा",
+		"save": "जतन करा",
+		"close": "बंद करा",
+		"retry": "पुन्हा प्रयत्न करा",
+		"logout": "लॉगआउट"
+	},
+	"login": {
+		"title": "लॉगिन",
+		"username": "युजरनेम किंवा ईमेल",
+		"password": "पासवर्ड",
+		"submit": "लॉगिन करा",
+		"error": "अवैध युजरनेम किंवा पासवर्ड"
+	},
+	"dashboard": {
+		"greeting": "नमस्कार, {name}!",
+		"leaveBalance": "रजा शिल्लक",
+		"pendingApprovals": "प्रलंबित मंजुरी",
+		"lastPayslip": "मागील वेतन चिठ्ठी",
+		"applyLeave": "रजा अर्ज",
+		"viewPayslips": "वेतन चिठ्ठी पहा",
+		"editProfile": "प्रोफाइल संपादित करा"
+	},
+	"leave": {
+		"apply": "रजा अर्ज",
+		"history": "रजा इतिहास",
+		"leaveType": "रजा प्रकार",
+		"fromDate": "पासून तारीख",
+		"toDate": "पर्यंत तारीख",
+		"reason": "कारण",
+		"status": "स्थिती",
+		"applied": "अर्ज केला",
+		"recommended": "शिफारस केली",
+		"approved": "मंजूर",
+		"rejected": "नाकारले",
+		"cancelled": "रद्द केले",
+		"submitSuccess": "रजा अर्ज सादर / Application submitted",
+		"cancelLeave": "रजा रद्द करा",
+		"cancelConfirm": "ही रजा अर्ज रद्द करायची आहे का?",
+		"cannotCancelStarted": "सुरू झालेली रजा रद्द करता येत नाही"
+	},
+	"payslips": {
+		"title": "वेतन चिठ्ठ्या",
+		"month": "महिना",
+		"netPay": "निव्वळ वेतन",
+		"download": "पीडीएफ डाउनलोड करा",
+		"view": "पहा"
+	},
+	"profile": {
+		"title": "प्रोफाइल",
+		"employeeId": "कर्मचारी आयडी",
+		"department": "विभाग",
+		"designation": "पद",
+		"dateOfBirth": "जन्मतारीख",
+		"phone": "फोन",
+		"email": "ईमेल",
+		"address": "पत्ता"
+	},
+	"theme": {
+		"light": "उजळ",
+		"dark": "गडद"
+	}
+}

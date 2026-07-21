@@ -1,0 +1,92 @@
+{
+ "actions": [],
+ "autoname": "format:{department}-{designation}",
+ "creation": "2026-07-20 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "department",
+  "designation",
+  "column_break_1",
+  "sanctioned_count",
+  "filled_count",
+  "vacancy",
+  "gr_reference"
+ ],
+ "fields": [
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Department",
+   "options": "Department",
+   "reqd": 1
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Designation",
+   "options": "Designation",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sanctioned_count",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Sanctioned Count",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "filled_count",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Filled Count",
+   "non_negative": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "vacancy",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Vacancy",
+   "read_only": 1,
+   "is_virtual": 1
+  },
+  {
+   "fieldname": "gr_reference",
+   "fieldtype": "Data",
+   "label": "GR Reference"
+  }
+ ],
+ "links": [],
+ "modified": "2026-07-20 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Municipal HR",
+ "name": "Sanctioned Post",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

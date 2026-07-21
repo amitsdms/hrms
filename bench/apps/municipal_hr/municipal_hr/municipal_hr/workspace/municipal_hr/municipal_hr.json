@@ -1,0 +1,80 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"corp-header\",\"type\":\"header\",\"data\":{\"text\":\"Municipal HR\",\"col\":12}},{\"id\":\"shortcuts-header\",\"type\":\"header\",\"data\":{\"text\":\"Quick Links\",\"col\":12}},{\"id\":\"shortcuts-block\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee\",\"col\":3}},{\"id\":\"shortcuts-block-2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Attendance\",\"col\":3}},{\"id\":\"shortcuts-block-3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Leave Application\",\"col\":3}},{\"id\":\"shortcuts-block-4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Payroll Entry\",\"col\":3}},{\"id\":\"shortcuts-block-5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sanctioned Post\",\"col\":3}},{\"id\":\"shortcuts-block-6\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Book Entry\",\"col\":3}},{\"id\":\"reports-header\",\"type\":\"header\",\"data\":{\"text\":\"Reports\",\"col\":12}},{\"id\":\"shortcuts-block-7\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Vacancy Position\",\"col\":3}},{\"id\":\"shortcuts-block-8\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee Register\",\"col\":3}},{\"id\":\"cards-header\",\"type\":\"header\",\"data\":{\"text\":\"Numbers\",\"col\":12}},{\"id\":\"card-1\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Headcount\",\"col\":3}},{\"id\":\"card-2\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Pending Leave Applications\",\"col\":3}}]",
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "hr",
+ "idx": 0,
+ "indicator_color": "blue",
+ "is_hidden": 0,
+ "label": "Municipal HR",
+ "links": [],
+ "module": "Municipal HR",
+ "name": "Municipal HR",
+ "number_cards": [],
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 1.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Employee",
+   "link_to": "Employee",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Attendance",
+   "link_to": "Attendance",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Leave Application",
+   "link_to": "Leave Application",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Payroll Entry",
+   "link_to": "Payroll Entry",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "label": "Sanctioned Post",
+   "link_to": "Sanctioned Post",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Service Book Entry",
+   "link_to": "Service Book Entry",
+   "type": "DocType"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "",
+   "label": "Vacancy Position",
+   "link_to": "Vacancy Position",
+   "type": "Report"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "",
+   "label": "Employee Register",
+   "link_to": "Employee Register",
+   "type": "Report"
+  }
+ ],
+ "title": "Municipal HR"
+}

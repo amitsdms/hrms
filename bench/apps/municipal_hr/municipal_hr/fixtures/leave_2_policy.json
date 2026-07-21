@@ -1,0 +1,13 @@
+[
+ {
+  "doctype": "Leave Policy",
+  "name": "Municipal Standard Leave Policy",
+  "title": "Municipal Standard Leave Policy",
+  "leave_policy_details": [
+   {"doctype": "Leave Policy Detail", "leave_type": "Earned Leave", "annual_allocation": 30},
+   {"doctype": "Leave Policy Detail", "leave_type": "Casual Leave", "annual_allocation": 8},
+   {"doctype": "Leave Policy Detail", "leave_type": "Half Pay Leave", "annual_allocation": 20},
+   {"doctype": "Leave Policy Detail", "leave_type": "Restricted Holiday", "annual_allocation": 2}
+  ]
+ }
+]

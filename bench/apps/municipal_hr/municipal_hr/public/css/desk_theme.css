@@ -1,0 +1,78 @@
+/* Municipal HR — Desk branding overrides. Colors match design-system/MASTER.md tokens. */
+
+:root {
+	--municipal-primary: #2563eb;
+	--municipal-primary-hover: #1d4ed8;
+	--municipal-surface: #f9fafb;
+	--municipal-on-surface: #1f2937;
+}
+
+.dark {
+	--municipal-primary: #3b82f6;
+	--municipal-primary-hover: #2563eb;
+	--municipal-surface: #1f2937;
+	--municipal-on-surface: #f3f4f6;
+}
+
+/* Navbar brand strip */
+.navbar {
+	border-bottom: 2px solid var(--municipal-primary);
+}
+
+.navbar-brand .app-logo {
+	max-height: 28px;
+}
+
+/* Primary buttons follow the municipal blue, not Frappe default */
+.btn-primary {
+	background-color: var(--municipal-primary) !important;
+	border-color: var(--municipal-primary) !important;
+}
+
+.btn-primary:hover {
+	background-color: var(--municipal-primary-hover) !important;
+}
+
+/* Workspace shortcut cards get a touch more separation for a governance feel */
+.widget.shortcut-widget-box {
+	border-radius: 8px;
+}
+
+/* Corporation logo slot injected by desk_theme.js into the workspace header */
+.municipal-corp-header {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 8px 0;
+}
+
+.municipal-corp-header img {
+	height: 40px;
+	width: auto;
+}
+
+.municipal-corp-header .corp-name-mr {
+	font-size: 1.1rem;
+	font-weight: 600;
+	color: var(--municipal-on-surface);
+}
+
+.municipal-corp-header .corp-name-en {
+	font-size: 0.8rem;
+	color: var(--municipal-on-surface);
+	opacity: 0.7;
+}
+
+/* Hide ERPNext modules irrelevant to HR — Employee-role users never see these anyway
+   via role_home_page, this rule covers HR-role staff browsing /app/erpnext-integrations
+   or similar accidental navigation to now-empty ERPNext modules. */
+.desk-sidebar-item[item-name="Selling"],
+.desk-sidebar-item[item-name="Buying"],
+.desk-sidebar-item[item-name="Stock"],
+.desk-sidebar-item[item-name="Manufacturing"],
+.desk-sidebar-item[item-name="CRM"],
+.desk-sidebar-item[item-name="Assets"],
+.desk-sidebar-item[item-name="Support"],
+.desk-sidebar-item[item-name="Website"] {
+	display: none !important;
+}

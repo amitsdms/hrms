@@ -1,0 +1,14 @@
+[
+ {
+  "doctype": "Shift Type",
+  "name": "General",
+  "start_time": "10:00:00",
+  "end_time": "18:00:00",
+  "enable_auto_attendance": 1,
+  "determine_check_in_and_check_out": "Strictly based on Log Type in Employee Checkin",
+  "process_attendance_after": "2026-01-01",
+  "mark_auto_attendance_on_holidays": 0,
+  "working_hours_threshold_for_half_day": 4,
+  "working_hours_threshold_for_absent": 2
+ }
+]

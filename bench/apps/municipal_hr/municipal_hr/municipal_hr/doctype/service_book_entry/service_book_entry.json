@@ -1,0 +1,96 @@
+{
+ "actions": [],
+ "autoname": "format:SB-{employee}-{#####}",
+ "creation": "2026-07-20 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "entry_type",
+  "entry_date",
+  "column_break_1",
+  "ref_doctype",
+  "ref_name",
+  "description_en",
+  "description_mr"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "entry_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Entry Type",
+   "options": "APPOINTMENT\nCONFIRMATION\nTRANSFER\nPROMOTION\nINCREMENT\nPAY_FIXATION\nLEAVE_RECORD\nSUSPENSION\nREINSTATEMENT\nPENALTY\nAWARD\nTRAINING\nRETIREMENT\nOTHER",
+   "reqd": 1
+  },
+  {
+   "fieldname": "entry_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Entry Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ref_doctype",
+   "fieldtype": "Link",
+   "label": "Reference DocType",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "ref_name",
+   "fieldtype": "Dynamic Link",
+   "label": "Reference Name",
+   "options": "ref_doctype"
+  },
+  {
+   "fieldname": "description_en",
+   "fieldtype": "Text",
+   "label": "Description (English)"
+  },
+  {
+   "fieldname": "description_mr",
+   "fieldtype": "Text",
+   "label": "Description (मराठी)"
+  }
+ ],
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-07-20 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Municipal HR",
+ "name": "Service Book Entry",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

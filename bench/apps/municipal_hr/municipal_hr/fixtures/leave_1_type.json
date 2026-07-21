@@ -1,0 +1,89 @@
+[
+ {
+  "doctype": "Leave Type",
+  "name": "Earned Leave",
+  "leave_type_name": "Earned Leave",
+  "max_leaves_allowed": 300,
+  "is_carry_forward": 1,
+  "maximum_carry_forwarded_leaves": 300,
+  "is_lwp": 0,
+  "allow_encashment": 0,
+  "custom_debit_multiplier": 1.0
+ },
+ {
+  "doctype": "Leave Type",
+  "name": "Casual Leave",
+  "leave_type_name": "Casual Leave",
+  "max_leaves_allowed": 8,
+  "is_carry_forward": 0,
+  "max_continuous_days_allowed": 7,
+  "is_lwp": 0,
+  "custom_debit_multiplier": 1.0
+ },
+ {
+  "doctype": "Leave Type",
+  "name": "Half Pay Leave",
+  "leave_type_name": "Half Pay Leave",
+  "max_leaves_allowed": 0,
+  "is_carry_forward": 1,
+  "is_lwp": 0,
+  "fraction_of_daily_salary_per_leave": 0.5,
+  "custom_debit_multiplier": 1.0
+ },
+ {
+  "doctype": "Leave Type",
+  "name": "Commuted Leave",
+  "leave_type_name": "Commuted Leave",
+  "max_leaves_allowed": 0,
+  "is_carry_forward": 0,
+  "is_lwp": 0,
+  "custom_debit_multiplier": 2.0,
+  "description": "Debits Half Pay Leave balance at 2x the days applied. Medical certificate required (validated at application intake, not enforced in schema)."
+ },
+ {
+  "doctype": "Leave Type",
+  "name": "Maternity Leave",
+  "leave_type_name": "Maternity Leave",
+  "max_leaves_allowed": 180,
+  "is_carry_forward": 0,
+  "is_lwp": 0,
+  "custom_debit_multiplier": 1.0
+ },
+ {
+  "doctype": "Leave Type",
+  "name": "Paternity Leave",
+  "leave_type_name": "Paternity Leave",
+  "max_leaves_allowed": 15,
+  "is_carry_forward": 0,
+  "is_lwp": 0,
+  "custom_debit_multiplier": 1.0
+ },
+ {
+  "doctype": "Leave Type",
+  "name": "Special Casual Leave",
+  "leave_type_name": "Special Casual Leave",
+  "max_leaves_allowed": 0,
+  "is_carry_forward": 0,
+  "is_lwp": 0,
+  "custom_debit_multiplier": 1.0
+ },
+ {
+  "doctype": "Leave Type",
+  "name": "Extraordinary Leave",
+  "leave_type_name": "Extraordinary Leave",
+  "max_leaves_allowed": 0,
+  "is_carry_forward": 0,
+  "is_lwp": 1,
+  "custom_debit_multiplier": 1.0
+ },
+ {
+  "doctype": "Leave Type",
+  "name": "Restricted Holiday",
+  "leave_type_name": "Restricted Holiday",
+  "max_leaves_allowed": 2,
+  "is_carry_forward": 0,
+  "is_optional_leave": 1,
+  "is_lwp": 0,
+  "custom_debit_multiplier": 1.0
+ }
+]

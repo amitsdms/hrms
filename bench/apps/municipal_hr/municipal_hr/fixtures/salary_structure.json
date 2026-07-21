@@ -1,0 +1,25 @@
+[
+ {
+  "doctype": "Salary Structure",
+  "name": "Municipal Standard",
+  "is_active": "Yes",
+  "payroll_frequency": "Monthly",
+  "company": "Municipal Corporation",
+  "currency": "INR",
+  "earnings": [
+   {"doctype": "Salary Detail", "salary_component": "Basic", "abbr": "BASIC", "depends_on_payment_days": 1, "amount_based_on_formula": 0, "parentfield": "earnings"},
+   {"doctype": "Salary Detail", "salary_component": "Dearness Allowance", "abbr": "DA", "depends_on_payment_days": 1, "amount_based_on_formula": 1, "formula": "base * frappe.get_cached_doc('Municipal HR Settings').da_rate_pct / 100", "parentfield": "earnings"},
+   {"doctype": "Salary Detail", "salary_component": "House Rent Allowance", "abbr": "HRA", "depends_on_payment_days": 1, "amount_based_on_formula": 1, "formula": "base * frappe.get_cached_doc('Municipal HR Settings').hra_class_pct / 100", "parentfield": "earnings"},
+   {"doctype": "Salary Detail", "salary_component": "Travel Allowance", "abbr": "TA", "depends_on_payment_days": 0, "amount_based_on_formula": 0, "parentfield": "earnings"},
+   {"doctype": "Salary Detail", "salary_component": "Washing Allowance", "abbr": "WASH", "depends_on_payment_days": 0, "amount_based_on_formula": 0, "parentfield": "earnings"}
+  ],
+  "deductions": [
+   {"doctype": "Salary Detail", "salary_component": "General Provident Fund", "abbr": "GPFD", "depends_on_payment_days": 1, "amount_based_on_formula": 1, "formula": "base * (employee.custom_gpf_or_nps == 'GPF') * frappe.get_cached_doc('Municipal HR Settings').gpf_min_pct / 100", "parentfield": "deductions"},
+   {"doctype": "Salary Detail", "salary_component": "NPS Employee Contribution", "abbr": "NPS_EMP", "depends_on_payment_days": 0, "amount_based_on_formula": 1, "formula": "(base + DA) * (employee.custom_gpf_or_nps == 'NPS') * frappe.get_cached_doc('Municipal HR Settings').nps_employee_pct / 100", "parentfield": "deductions"},
+   {"doctype": "Salary Detail", "salary_component": "NPS Employer Contribution", "abbr": "NPS_ER", "depends_on_payment_days": 0, "amount_based_on_formula": 1, "formula": "(base + DA) * (employee.custom_gpf_or_nps == 'NPS') * frappe.get_cached_doc('Municipal HR Settings').nps_employer_pct / 100", "parentfield": "deductions"},
+   {"doctype": "Salary Detail", "salary_component": "Professional Tax", "abbr": "PT", "depends_on_payment_days": 0, "amount_based_on_formula": 1, "formula": "municipal_hr.municipal_hr.payroll_rules.pt_slab(base + DA, month)", "parentfield": "deductions"},
+   {"doctype": "Salary Detail", "salary_component": "Income Tax", "abbr": "IT", "depends_on_payment_days": 0, "amount_based_on_formula": 0, "parentfield": "deductions"},
+   {"doctype": "Salary Detail", "salary_component": "Recovery", "abbr": "RECOVERY", "depends_on_payment_days": 0, "amount_based_on_formula": 0, "parentfield": "deductions"}
+  ]
+ }
+]

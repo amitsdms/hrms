@@ -1,0 +1,24 @@
+[
+ {
+  "doctype": "Number Card",
+  "name": "Total Headcount",
+  "label": "Total Headcount",
+  "document_type": "Employee",
+  "function": "Count",
+  "filters_json": "[[\"Employee\",\"status\",\"=\",\"Active\"]]",
+  "is_public": 1,
+  "module": "Municipal HR",
+  "color": "#2563eb"
+ },
+ {
+  "doctype": "Number Card",
+  "name": "Pending Leave Applications",
+  "label": "Pending Leave Applications",
+  "document_type": "Leave Application",
+  "function": "Count",
+  "filters_json": "[[\"Leave Application\",\"status\",\"in\",[\"Applied\",\"Recommended\"]]]",
+  "is_public": 1,
+  "module": "Municipal HR",
+  "color": "#f59e0b"
+ }
+]

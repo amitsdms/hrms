@@ -1,0 +1,30 @@
+[
+ {
+  "doctype": "Workflow",
+  "name": "Municipal Leave Approval",
+  "workflow_name": "Municipal Leave Approval",
+  "document_type": "Leave Application",
+  "is_active": 1,
+  "workflow_state_field": "status",
+  "send_email_alert": 1,
+  "states": [
+   {"state": "Draft", "doc_status": "0", "allow_edit": "Employee", "style": "Warning"},
+   {"state": "Applied", "doc_status": "0", "allow_edit": "Employee", "style": "Warning"},
+   {"state": "Recommended", "doc_status": "0", "allow_edit": "Dept Head", "style": "Primary"},
+   {"state": "Approved", "doc_status": "1", "allow_edit": "HR Manager", "style": "Success"},
+   {"state": "Rejected", "doc_status": "0", "allow_edit": "HR Manager", "style": "Danger"},
+   {"state": "Withdrawn", "doc_status": "0", "allow_edit": "Employee", "style": "Danger"},
+   {"state": "Cancelled", "doc_status": "2", "allow_edit": "HR Manager", "style": "Danger"}
+  ],
+  "transitions": [
+   {"state": "Draft", "action": "Submit", "next_state": "Applied", "allowed": "Employee", "allow_self_approval": 1},
+   {"state": "Applied", "action": "Recommend", "next_state": "Recommended", "allowed": "Dept Head"},
+   {"state": "Applied", "action": "Reject", "next_state": "Rejected", "allowed": "Dept Head"},
+   {"state": "Recommended", "action": "Approve", "next_state": "Approved", "allowed": "HR Manager"},
+   {"state": "Recommended", "action": "Reject", "next_state": "Rejected", "allowed": "HR Manager"},
+   {"state": "Applied", "action": "Cancel", "next_state": "Withdrawn", "allowed": "Employee"},
+   {"state": "Recommended", "action": "Cancel", "next_state": "Withdrawn", "allowed": "Employee"},
+   {"state": "Approved", "action": "Cancel", "next_state": "Cancelled", "allowed": "HR Manager"}
+  ]
+ }
+]

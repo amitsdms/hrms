@@ -1,0 +1,30 @@
+[
+ {
+  "doctype": "Role",
+  "name": "Establishment Clerk",
+  "role_name": "Establishment Clerk",
+  "desk_access": 1,
+  "disabled": 0
+ },
+ {
+  "doctype": "Role",
+  "name": "Payroll Officer",
+  "role_name": "Payroll Officer",
+  "desk_access": 1,
+  "disabled": 0
+ },
+ {
+  "doctype": "Role",
+  "name": "Dept Head",
+  "role_name": "Dept Head",
+  "desk_access": 1,
+  "disabled": 0
+ },
+ {
+  "doctype": "Role",
+  "name": "HRMS Auditor",
+  "role_name": "HRMS Auditor",
+  "desk_access": 1,
+  "disabled": 0
+ }
+]

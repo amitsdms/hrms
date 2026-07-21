@@ -1,0 +1,15 @@
+# Frappe bench is a working directory, not source. Only municipal_hr is our IP —
+# frappe/erpnext/hrms are vendored by `bench get-app` (and must never be edited
+# per the FSD), while env/, sites/ and node_modules/ are machine-local artifacts.
+# Recreate the rest with scripts/setup_bench.sh.
+bench/*
+!bench/apps/
+bench/apps/*
+!bench/apps/municipal_hr/
+
+__pycache__/
+*.py[cod]
+node_modules/
+.next/
+.DS_Store
+*.log

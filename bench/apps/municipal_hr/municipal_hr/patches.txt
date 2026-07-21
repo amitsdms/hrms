@@ -1,0 +1,4 @@
+[pre_model_sync]
+
+[post_model_sync]
+municipal_hr.patches.v1_0.add_attendance_late_field

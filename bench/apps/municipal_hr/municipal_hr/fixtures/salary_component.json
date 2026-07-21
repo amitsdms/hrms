@@ -1,0 +1,109 @@
+[
+ {
+  "doctype": "Salary Component",
+  "name": "Basic",
+  "salary_component": "Basic",
+  "salary_component_abbr": "BASIC",
+  "type": "Earning",
+  "amount_based_on_formula": 0,
+  "depends_on_payment_days": 1
+ },
+ {
+  "doctype": "Salary Component",
+  "name": "Dearness Allowance",
+  "salary_component": "Dearness Allowance",
+  "salary_component_abbr": "DA",
+  "type": "Earning",
+  "amount_based_on_formula": 1,
+  "formula": "base * frappe.get_cached_doc('Municipal HR Settings').da_rate_pct / 100",
+  "depends_on_payment_days": 1
+ },
+ {
+  "doctype": "Salary Component",
+  "name": "House Rent Allowance",
+  "salary_component": "House Rent Allowance",
+  "salary_component_abbr": "HRA",
+  "type": "Earning",
+  "amount_based_on_formula": 1,
+  "formula": "base * frappe.get_cached_doc('Municipal HR Settings').hra_class_pct / 100",
+  "depends_on_payment_days": 1
+ },
+ {
+  "doctype": "Salary Component",
+  "name": "Travel Allowance",
+  "salary_component": "Travel Allowance",
+  "salary_component_abbr": "TA",
+  "type": "Earning",
+  "amount_based_on_formula": 0,
+  "depends_on_payment_days": 0
+ },
+ {
+  "doctype": "Salary Component",
+  "name": "Washing Allowance",
+  "salary_component": "Washing Allowance",
+  "salary_component_abbr": "WASH",
+  "type": "Earning",
+  "amount_based_on_formula": 0,
+  "depends_on_payment_days": 0
+ },
+ {
+  "doctype": "Salary Component",
+  "name": "General Provident Fund",
+  "salary_component": "General Provident Fund",
+  "salary_component_abbr": "GPFD",
+  "type": "Deduction",
+  "amount_based_on_formula": 1,
+  "formula": "base * (employee.custom_gpf_or_nps == 'GPF') * frappe.get_cached_doc('Municipal HR Settings').gpf_min_pct / 100",
+  "depends_on_payment_days": 1
+ },
+ {
+  "doctype": "Salary Component",
+  "name": "NPS Employee Contribution",
+  "salary_component": "NPS Employee Contribution",
+  "salary_component_abbr": "NPS_EMP",
+  "type": "Deduction",
+  "amount_based_on_formula": 1,
+  "formula": "(base + DA) * (employee.custom_gpf_or_nps == 'NPS') * frappe.get_cached_doc('Municipal HR Settings').nps_employee_pct / 100",
+  "depends_on_payment_days": 0
+ },
+ {
+  "doctype": "Salary Component",
+  "name": "NPS Employer Contribution",
+  "salary_component": "NPS Employer Contribution",
+  "salary_component_abbr": "NPS_ER",
+  "type": "Deduction",
+  "statistical_component": 1,
+  "do_not_include_in_total": 1,
+  "amount_based_on_formula": 1,
+  "formula": "(base + DA) * (employee.custom_gpf_or_nps == 'NPS') * frappe.get_cached_doc('Municipal HR Settings').nps_employer_pct / 100",
+  "depends_on_payment_days": 0
+ },
+ {
+  "doctype": "Salary Component",
+  "name": "Professional Tax",
+  "salary_component": "Professional Tax",
+  "salary_component_abbr": "PT",
+  "type": "Deduction",
+  "amount_based_on_formula": 1,
+  "formula": "municipal_hr.municipal_hr.payroll_rules.pt_slab(base + DA, month)",
+  "depends_on_payment_days": 0
+ },
+ {
+  "doctype": "Salary Component",
+  "name": "Income Tax",
+  "salary_component": "Income Tax",
+  "salary_component_abbr": "IT",
+  "type": "Deduction",
+  "is_income_tax_component": 0,
+  "variable_based_on_taxable_salary": 0,
+  "depends_on_payment_days": 0
+ },
+ {
+  "doctype": "Salary Component",
+  "name": "Recovery",
+  "salary_component": "Recovery",
+  "salary_component_abbr": "RECOVERY",
+  "type": "Deduction",
+  "depends_on_payment_days": 0
+ }
+]

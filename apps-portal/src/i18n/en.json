@@ -1,0 +1,67 @@
+{
+	"common": {
+		"appName": "Municipal HR Portal",
+		"loading": "Loading...",
+		"submit": "Submit",
+		"cancel": "Cancel",
+		"save": "Save",
+		"close": "Close",
+		"retry": "Retry",
+		"logout": "Log out"
+	},
+	"login": {
+		"title": "Sign in",
+		"username": "Username or Email",
+		"password": "Password",
+		"submit": "Sign in",
+		"error": "Invalid username or password"
+	},
+	"dashboard": {
+		"greeting": "Hello, {name}!",
+		"leaveBalance": "Leave Balance",
+		"pendingApprovals": "Pending Approvals",
+		"lastPayslip": "Last Payslip",
+		"applyLeave": "Apply Leave",
+		"viewPayslips": "View Payslips",
+		"editProfile": "Edit Profile"
+	},
+	"leave": {
+		"apply": "Apply Leave",
+		"history": "Leave History",
+		"leaveType": "Leave Type",
+		"fromDate": "From Date",
+		"toDate": "To Date",
+		"reason": "Reason",
+		"status": "Status",
+		"applied": "Applied",
+		"recommended": "Recommended",
+		"approved": "Approved",
+		"rejected": "Rejected",
+		"cancelled": "Cancelled",
+		"submitSuccess": "Leave application submitted",
+		"cancelLeave": "Cancel Leave",
+		"cancelConfirm": "Cancel this leave application?",
+		"cannotCancelStarted": "Cannot cancel a leave that has already started"
+	},
+	"payslips": {
+		"title": "Payslips",
+		"month": "Month",
+		"netPay": "Net Pay",
+		"download": "Download PDF",
+		"view": "View"
+	},
+	"profile": {
+		"title": "Profile",
+		"employeeId": "Employee ID",
+		"department": "Department",
+		"designation": "Designation",
+		"dateOfBirth": "Date of Birth",
+		"phone": "Phone",
+		"email": "Email",
+		"address": "Address"
+	},
+	"theme": {
+		"light": "Light",
+		"dark": "Dark"
+	}
+}

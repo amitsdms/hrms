@@ -1,0 +1,16 @@
+{
+ "align_labels_right": 0,
+ "css": "@page{size:A4;margin:15mm}.service-book-header{text-align:center;margin-bottom:16px}.service-book-header .crest{height:60px}.service-book-header h2{margin:4px 0;font-family:'Noto Sans Devanagari',sans-serif}.sb-table{width:100%;border-collapse:collapse;font-size:12px}.sb-table th,.sb-table td{border:1px solid #444;padding:6px 8px;text-align:left}.sb-table th{background:#f0f0f0}.sb-bilingual{font-size:11px;color:#555}",
+ "disabled": 0,
+ "doc_type": "Employee",
+ "doctype": "Print Format",
+ "html": "<div class=\"service-book-header\">\n  {% if True %}\n  <h2>{{ frappe.db.get_single_value('Municipal HR Settings', 'corporation_name_mr') or '' }}</h2>\n  <div class=\"sb-bilingual\">{{ frappe.db.get_single_value('Municipal HR Settings', 'corporation_name_en') or '' }}</div>\n  {% endif %}\n  <h3>सेवा पुस्तक / Service Book</h3>\n</div>\n\n<table class=\"sb-table\" style=\"margin-bottom:16px\">\n  <tr><td><strong>कर्मचारी / Employee</strong></td><td>{{ doc.employee_name }} ({{ doc.custom_name_mr or '' }})</td>\n      <td><strong>सेवार्थ आयडी / Sevarth ID</strong></td><td>{{ doc.custom_sevarth_id or '' }}</td></tr>\n  <tr><td><strong>विभाग / Department</strong></td><td>{{ doc.department or '' }}</td>\n      <td><strong>पद / Designation</strong></td><td>{{ doc.designation or '' }}</td></tr>\n  <tr><td><strong>जन्मतारीख / DOB</strong></td><td>{{ frappe.utils.formatdate(doc.date_of_birth) if doc.date_of_birth else '' }}</td>\n      <td><strong>निवृत्ती तारीख / Retirement</strong></td><td>{{ frappe.utils.formatdate(doc.custom_retirement_date) if doc.custom_retirement_date else '' }}</td></tr>\n</table>\n\n<table class=\"sb-table\">\n  <thead>\n    <tr>\n      <th>दिनांक / Date</th>\n      <th>प्रकार / Type</th>\n      <th>तपशील (मराठी) / Details (Marathi)</th>\n      <th>Details (English)</th>\n    </tr>\n  </thead>\n  <tbody>\n    {% set entries = frappe.get_all('Service Book Entry', filters={'employee': doc.name, 'docstatus': 1}, fields=['entry_date', 'entry_type', 'description_en', 'description_mr'], order_by='entry_date asc') %}\n    {% for e in entries %}\n    <tr>\n      <td>{{ frappe.utils.formatdate(e.entry_date) }}</td>\n      <td>{{ e.entry_type }}</td>\n      <td>{{ e.description_mr or '' }}</td>\n      <td>{{ e.description_en or '' }}</td>\n    </tr>\n    {% endfor %}\n  </tbody>\n</table>\n",
+ "line_breaks": 0,
+ "module": "Municipal HR",
+ "name": "Service Book",
+ "print_format_builder": 0,
+ "print_format_type": "Jinja",
+ "raw_printing": 0,
+ "standard": "Yes",
+ "pdf_generator": "chrome"
+}

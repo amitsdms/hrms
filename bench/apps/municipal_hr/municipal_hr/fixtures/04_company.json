@@ -1,0 +1,11 @@
+[
+ {
+  "doctype": "Company",
+  "name": "Municipal Corporation",
+  "company_name": "Municipal Corporation",
+  "abbr": "MC",
+  "default_currency": "INR",
+  "country": "India",
+  "default_holiday_list": "Maharashtra 2026"
+ }
+]

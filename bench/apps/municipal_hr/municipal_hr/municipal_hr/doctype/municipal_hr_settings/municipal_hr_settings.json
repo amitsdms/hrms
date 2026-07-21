@@ -1,0 +1,270 @@
+{
+ "actions": [],
+ "creation": "2026-07-20 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "attendance_section",
+  "attendance_grace_mins",
+  "late_marks_per_half_cl",
+  "attendance_freeze_day",
+  "column_break_att",
+  "biometric_sync_interval_mins",
+  "biometric_protocol",
+  "device_api_key",
+  "leave_section",
+  "cl_annual_credit",
+  "el_credit_per_halfyear",
+  "el_max_accumulation",
+  "column_break_leave",
+  "hpl_credit_per_halfyear",
+  "payroll_section",
+  "da_rate_pct",
+  "hra_class_pct",
+  "column_break_pay",
+  "nps_employee_pct",
+  "nps_employer_pct",
+  "gpf_min_pct",
+  "pt_slab_json",
+  "hr_section",
+  "retirement_age_years",
+  "column_break_hr",
+  "portal_theme_default",
+  "branding_section",
+  "corporation_name_en",
+  "corporation_name_mr"
+ ],
+ "fields": [
+  {
+   "fieldname": "attendance_section",
+   "fieldtype": "Section Break",
+   "label": "Attendance & Biometric"
+  },
+  {
+   "default": "15",
+   "description": "Minutes of grace after shift start before a checkin counts as late",
+   "fieldname": "attendance_grace_mins",
+   "fieldtype": "Int",
+   "label": "Attendance Grace (mins)",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "default": "3",
+   "description": "Number of late marks in a month that debit half a Casual Leave",
+   "fieldname": "late_marks_per_half_cl",
+   "fieldtype": "Int",
+   "label": "Late Marks per ½ CL",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "default": "25",
+   "description": "Day of month after which the prior month's attendance is locked for payroll",
+   "fieldname": "attendance_freeze_day",
+   "fieldtype": "Int",
+   "label": "Attendance Freeze Day",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_att",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "10",
+   "fieldname": "biometric_sync_interval_mins",
+   "fieldtype": "Int",
+   "label": "Biometric Sync Interval (mins)",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "default": "HTTP_PULL",
+   "fieldname": "biometric_protocol",
+   "fieldtype": "Select",
+   "label": "Biometric Protocol",
+   "options": "HTTP_PULL\nADMS_PUSH",
+   "reqd": 1
+  },
+  {
+   "fieldname": "device_api_key",
+   "fieldtype": "Password",
+   "label": "Device API Key"
+  },
+  {
+   "fieldname": "leave_section",
+   "fieldtype": "Section Break",
+   "label": "Leave Credits"
+  },
+  {
+   "default": "8",
+   "description": "Credited 1 Jan every year, no carry-forward",
+   "fieldname": "cl_annual_credit",
+   "fieldtype": "Float",
+   "label": "CL Annual Credit",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "default": "15",
+   "description": "Credited 1 Jan and 1 Jul",
+   "fieldname": "el_credit_per_halfyear",
+   "fieldtype": "Float",
+   "label": "EL Credit per Half-Year",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "default": "300",
+   "fieldname": "el_max_accumulation",
+   "fieldtype": "Float",
+   "label": "EL Max Accumulation",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_leave",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "10",
+   "description": "Credited 1 Jan and 1 Jul",
+   "fieldname": "hpl_credit_per_halfyear",
+   "fieldtype": "Float",
+   "label": "HPL Credit per Half-Year",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "payroll_section",
+   "fieldtype": "Section Break",
+   "label": "Payroll & Statutory Rates"
+  },
+  {
+   "default": "55.0",
+   "description": "Dearness Allowance % of Basic — update per Government Resolution",
+   "fieldname": "da_rate_pct",
+   "fieldtype": "Percent",
+   "label": "DA Rate (%)",
+   "reqd": 1
+  },
+  {
+   "default": "27.0",
+   "fieldname": "hra_class_pct",
+   "fieldtype": "Percent",
+   "label": "HRA Class (%)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_pay",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "10.0",
+   "fieldname": "nps_employee_pct",
+   "fieldtype": "Percent",
+   "label": "NPS Employee (%)",
+   "reqd": 1
+  },
+  {
+   "default": "14.0",
+   "fieldname": "nps_employer_pct",
+   "fieldtype": "Percent",
+   "label": "NPS Employer (%)",
+   "reqd": 1
+  },
+  {
+   "default": "6.0",
+   "fieldname": "gpf_min_pct",
+   "fieldtype": "Percent",
+   "label": "GPF Minimum (%)",
+   "reqd": 1
+  },
+  {
+   "default": "{\"default\": [[0, 7500, 0], [7501, 10000, 175], [10001, null, 200]], \"feb_default\": 300}",
+   "description": "Maharashtra PT slabs as JSON: default monthly slabs + February special amount",
+   "fieldname": "pt_slab_json",
+   "fieldtype": "Code",
+   "label": "PT Slab (JSON)",
+   "options": "JSON",
+   "reqd": 1
+  },
+  {
+   "fieldname": "hr_section",
+   "fieldtype": "Section Break",
+   "label": "HR"
+  },
+  {
+   "default": "58",
+   "fieldname": "retirement_age_years",
+   "fieldtype": "Int",
+   "label": "Retirement Age (years)",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_hr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "light",
+   "fieldname": "portal_theme_default",
+   "fieldtype": "Select",
+   "label": "Portal Default Theme",
+   "options": "light\ndark"
+  },
+  {
+   "fieldname": "branding_section",
+   "fieldtype": "Section Break",
+   "label": "Branding"
+  },
+  {
+   "fieldname": "corporation_name_en",
+   "fieldtype": "Data",
+   "label": "Corporation Name (English)"
+  },
+  {
+   "fieldname": "corporation_name_mr",
+   "fieldtype": "Data",
+   "label": "Corporation Name (मराठी)"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-07-20 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Municipal HR",
+ "name": "Municipal HR Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "read": 1,
+   "role": "HR Manager",
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "read": 1,
+   "role": "HRMS Auditor",
+   "write": 0
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

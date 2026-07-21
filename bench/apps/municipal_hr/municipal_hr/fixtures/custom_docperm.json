@@ -1,0 +1,40 @@
+[
+ {"doctype": "Custom DocPerm", "name": "Employee-Establishment Clerk-0", "parent": "Employee", "role": "Establishment Clerk", "permlevel": 0, "read": 1, "write": 1, "create": 1, "delete": 0, "report": 1, "export": 1, "print": 1, "email": 1, "share": 1, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Employee-HRMS Auditor-0", "parent": "Employee", "role": "HRMS Auditor", "permlevel": 0, "read": 1, "write": 0, "create": 0, "delete": 0, "report": 1, "export": 1, "print": 1, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Employee-Dept Head-0", "parent": "Employee", "role": "Dept Head", "permlevel": 0, "read": 1, "write": 0, "create": 0, "delete": 0, "report": 1, "select": 1},
+
+ {"doctype": "Custom DocPerm", "name": "Attendance-Establishment Clerk-0", "parent": "Attendance", "role": "Establishment Clerk", "permlevel": 0, "read": 1, "write": 1, "create": 1, "delete": 0, "submit": 1, "report": 1, "export": 1, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Attendance-HRMS Auditor-0", "parent": "Attendance", "role": "HRMS Auditor", "permlevel": 0, "read": 1, "write": 0, "create": 0, "delete": 0, "report": 1, "export": 1, "select": 1},
+
+ {"doctype": "Custom DocPerm", "name": "Attendance Request-Establishment Clerk-0", "parent": "Attendance Request", "role": "Establishment Clerk", "permlevel": 0, "read": 1, "write": 1, "create": 1, "delete": 0, "submit": 1, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Attendance Request-Dept Head-0", "parent": "Attendance Request", "role": "Dept Head", "permlevel": 0, "read": 1, "write": 1, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Attendance Request-HRMS Auditor-0", "parent": "Attendance Request", "role": "HRMS Auditor", "permlevel": 0, "read": 1, "report": 1, "select": 1},
+
+ {"doctype": "Custom DocPerm", "name": "Leave Application-Dept Head-0", "parent": "Leave Application", "role": "Dept Head", "permlevel": 0, "read": 1, "write": 1, "create": 0, "delete": 0, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Leave Application-Establishment Clerk-0", "parent": "Leave Application", "role": "Establishment Clerk", "permlevel": 0, "read": 1, "write": 0, "create": 0, "report": 1, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Leave Application-HRMS Auditor-0", "parent": "Leave Application", "role": "HRMS Auditor", "permlevel": 0, "read": 1, "write": 0, "create": 0, "delete": 0, "report": 1, "export": 1, "select": 1},
+
+ {"doctype": "Custom DocPerm", "name": "Payroll Entry-Payroll Officer-0", "parent": "Payroll Entry", "role": "Payroll Officer", "permlevel": 0, "read": 1, "write": 1, "create": 1, "delete": 0, "submit": 1, "cancel": 1, "report": 1, "export": 1, "print": 1, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Payroll Entry-HRMS Auditor-0", "parent": "Payroll Entry", "role": "HRMS Auditor", "permlevel": 0, "read": 1, "write": 0, "create": 0, "delete": 0, "report": 1, "export": 1, "select": 1},
+
+ {"doctype": "Custom DocPerm", "name": "Salary Slip-Payroll Officer-0", "parent": "Salary Slip", "role": "Payroll Officer", "permlevel": 0, "read": 1, "write": 1, "create": 1, "delete": 0, "submit": 1, "cancel": 1, "report": 1, "export": 1, "print": 1, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Salary Slip-HRMS Auditor-0", "parent": "Salary Slip", "role": "HRMS Auditor", "permlevel": 0, "read": 1, "write": 0, "create": 0, "delete": 0, "report": 1, "export": 1, "select": 1},
+
+ {"doctype": "Custom DocPerm", "name": "Sanctioned Post-Establishment Clerk-0", "parent": "Sanctioned Post", "role": "Establishment Clerk", "permlevel": 0, "read": 1, "write": 1, "create": 1, "delete": 0, "report": 1, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Sanctioned Post-HR Manager-0", "parent": "Sanctioned Post", "role": "HR Manager", "permlevel": 0, "read": 1, "write": 1, "create": 1, "delete": 1, "report": 1, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Sanctioned Post-HRMS Auditor-0", "parent": "Sanctioned Post", "role": "HRMS Auditor", "permlevel": 0, "read": 1, "write": 0, "create": 0, "delete": 0, "report": 1, "select": 1},
+
+ {"doctype": "Custom DocPerm", "name": "Service Book Entry-Establishment Clerk-0", "parent": "Service Book Entry", "role": "Establishment Clerk", "permlevel": 0, "read": 1, "write": 1, "create": 1, "delete": 0, "submit": 1, "cancel": 0, "amend": 0, "report": 1, "print": 1, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Service Book Entry-HR Manager-0", "parent": "Service Book Entry", "role": "HR Manager", "permlevel": 0, "read": 1, "write": 1, "create": 1, "delete": 0, "submit": 1, "cancel": 0, "amend": 0, "report": 1, "print": 1, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Service Book Entry-HRMS Auditor-0", "parent": "Service Book Entry", "role": "HRMS Auditor", "permlevel": 0, "read": 1, "write": 0, "create": 0, "delete": 0, "cancel": 0, "amend": 0, "report": 1, "print": 1, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Service Book Entry-Employee-0", "parent": "Service Book Entry", "role": "Employee", "permlevel": 0, "read": 1, "if_owner": 0, "write": 0, "create": 0, "delete": 0, "select": 1},
+
+ {"doctype": "Custom DocPerm", "name": "Pay Fixation-Payroll Officer-0", "parent": "Pay Fixation", "role": "Payroll Officer", "permlevel": 0, "read": 1, "write": 1, "create": 1, "delete": 0, "submit": 1, "report": 1, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Pay Fixation-HRMS Auditor-0", "parent": "Pay Fixation", "role": "HRMS Auditor", "permlevel": 0, "read": 1, "write": 0, "create": 0, "delete": 0, "report": 1, "select": 1},
+
+ {"doctype": "Custom DocPerm", "name": "Transfer Order-Establishment Clerk-0", "parent": "Transfer Order", "role": "Establishment Clerk", "permlevel": 0, "read": 1, "write": 1, "create": 1, "delete": 0, "submit": 1, "report": 1, "print": 1, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Transfer Order-HRMS Auditor-0", "parent": "Transfer Order", "role": "HRMS Auditor", "permlevel": 0, "read": 1, "write": 0, "create": 0, "delete": 0, "report": 1, "select": 1},
+
+ {"doctype": "Custom DocPerm", "name": "Promotion Order-Establishment Clerk-0", "parent": "Promotion Order", "role": "Establishment Clerk", "permlevel": 0, "read": 1, "write": 1, "create": 1, "delete": 0, "submit": 1, "report": 1, "print": 1, "select": 1},
+ {"doctype": "Custom DocPerm", "name": "Promotion Order-HRMS Auditor-0", "parent": "Promotion Order", "role": "HRMS Auditor", "permlevel": 0, "read": 1, "write": 0, "create": 0, "delete": 0, "report": 1, "select": 1}
+]

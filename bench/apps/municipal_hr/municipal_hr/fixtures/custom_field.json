@@ -1,0 +1,114 @@
+[
+ {
+  "doctype": "Custom Field",
+  "name": "Employee-custom_sanctioned_post",
+  "dt": "Employee",
+  "fieldname": "custom_sanctioned_post",
+  "label": "Sanctioned Post",
+  "fieldtype": "Link",
+  "options": "Sanctioned Post",
+  "insert_after": "designation"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Employee-custom_sevarth_id",
+  "dt": "Employee",
+  "fieldname": "custom_sevarth_id",
+  "label": "Sevarth ID",
+  "fieldtype": "Data",
+  "unique": 1,
+  "insert_after": "employee_number"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Employee-custom_category",
+  "dt": "Employee",
+  "fieldname": "custom_category",
+  "label": "Category",
+  "fieldtype": "Select",
+  "options": "OPEN\nSC\nST\nOBC\nVJNT\nSBC\nEWS",
+  "insert_after": "custom_sevarth_id"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Employee-custom_name_mr",
+  "dt": "Employee",
+  "fieldname": "custom_name_mr",
+  "label": "Name (मराठी)",
+  "fieldtype": "Data",
+  "insert_after": "employee_name"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Employee-custom_de_pending",
+  "dt": "Employee",
+  "fieldname": "custom_de_pending",
+  "label": "Departmental Enquiry Pending",
+  "fieldtype": "Check",
+  "default": "0",
+  "insert_after": "custom_category"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Employee-custom_matrix_level",
+  "dt": "Employee",
+  "fieldname": "custom_matrix_level",
+  "label": "Pay Matrix Level",
+  "fieldtype": "Int",
+  "non_negative": 1,
+  "insert_after": "custom_sanctioned_post"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Employee-custom_cell_index",
+  "dt": "Employee",
+  "fieldname": "custom_cell_index",
+  "label": "Pay Matrix Cell",
+  "fieldtype": "Int",
+  "non_negative": 1,
+  "insert_after": "custom_matrix_level"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Employee-custom_gpf_or_nps",
+  "dt": "Employee",
+  "fieldname": "custom_gpf_or_nps",
+  "label": "GPF or NPS",
+  "fieldtype": "Select",
+  "options": "GPF\nNPS",
+  "insert_after": "custom_cell_index"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Employee-custom_retirement_date",
+  "dt": "Employee",
+  "fieldname": "custom_retirement_date",
+  "label": "Retirement Date",
+  "fieldtype": "Date",
+  "read_only": 1,
+  "insert_after": "date_of_birth",
+  "description": "Auto-computed: Date of Birth + Municipal HR Settings.retirement_age_years"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Leave Type-custom_debit_multiplier",
+  "dt": "Leave Type",
+  "fieldname": "custom_debit_multiplier",
+  "label": "Debit Multiplier",
+  "fieldtype": "Float",
+  "default": "1.0",
+  "description": "Ledger debit multiplier against this leave type's own balance, or against a linked leave type (e.g. Commuted Leave = 2.0, debits Half Pay Leave at 2x days)",
+  "insert_after": "max_leaves_allowed"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Leave Ledger Entry-custom_marker",
+  "dt": "Leave Ledger Entry",
+  "fieldname": "custom_marker",
+  "label": "Idempotency Marker",
+  "fieldtype": "Data",
+  "read_only": 1,
+  "description": "Free-text dedup key for system-generated ledger entries (late-mark debits, credit jobs) — transaction_name is a Dynamic Link and can't hold a synthetic marker string.",
+  "insert_after": "transaction_name"
+ }
+]

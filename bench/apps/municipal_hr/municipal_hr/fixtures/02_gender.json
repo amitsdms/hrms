@@ -1,0 +1,5 @@
+[
+ {"doctype": "Gender", "name": "Male"},
+ {"doctype": "Gender", "name": "Female"},
+ {"doctype": "Gender", "name": "Other"}
+]
