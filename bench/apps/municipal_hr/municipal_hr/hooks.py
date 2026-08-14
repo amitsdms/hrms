@@ -17,7 +17,8 @@ fixtures = [
 		"Pay Fixation", "Transfer Order", "Promotion Order",
 	]]]},
 	{"dt": "Custom Field", "filters": [["dt", "in", [
-		"Employee", "Leave Type", "Attendance",
+		"Employee", "Leave Type", "Attendance", "Leave Ledger Entry",
+		"Salary Structure Assignment",
 	]]]},
 	{"dt": "Property Setter"},
 	{"dt": "Shift Type", "filters": [["name", "=", "General"]]},

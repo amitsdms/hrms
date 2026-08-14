@@ -1,6 +1,19 @@
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
+import { Anek_Devanagari, Mukta } from "next/font/google";
 import { locales } from "@/i18n/request";
+
+const display = Anek_Devanagari({
+	subsets: ["latin", "devanagari"],
+	weight: ["500", "600", "700"],
+	variable: "--font-display",
+});
+
+const body = Mukta({
+	subsets: ["latin", "devanagari"],
+	weight: ["400", "500", "600", "700"],
+	variable: "--font-body",
+});
 
 export function generateStaticParams() {
 	return locales.map((locale) => ({ locale }));
@@ -8,15 +21,16 @@ export function generateStaticParams() {
 
 export default async function LocaleLayout({
 	children,
-	params: { locale },
+	params,
 }: {
 	children: React.ReactNode;
-	params: { locale: string };
+	params: Promise<{ locale: string }>;
 }) {
+	const { locale } = await params;
 	const messages = await getMessages();
 
 	return (
-		<html lang={locale} dir="ltr">
+		<html lang={locale} dir="ltr" suppressHydrationWarning className={`${display.variable} ${body.variable}`}>
 			<body>
 				<NextIntlClientProvider locale={locale} messages={messages}>
 					<script

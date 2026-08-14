@@ -88,6 +88,13 @@ def apply_leave(from_date, to_date, leave_type, reason=None):
 	)
 	try:
 		leave.insert()
+		# Draft -> Applied (the workflow's Submit transition), else the application
+		# never reaches the Dept Head's queue. status is a permlevel-1 field that a
+		# plain Employee save silently resets, hence ignore_permissions; the workflow
+		# validator still runs on save and rejects any transition not allowed to the
+		# session user's roles, so this cannot be abused to jump states.
+		leave.status = "Applied"
+		leave.save(ignore_permissions=True)
 	except frappe.ValidationError as e:
 		frappe.throw(str(e))
 
@@ -118,11 +125,17 @@ def cancel_leave(name):
 	if not can_cancel_leave(leave):
 		frappe.throw(_("Cannot cancel a leave that has already started / सुरू झालेली रजा रद्द करता येत नाही"))
 
-	leave.status = "Cancelled"
 	if leave.docstatus == 1:
+		# Approved leave: docstatus 2 state (HR-level cancel; unreachable from the
+		# portal UI, which only offers cancel on Applied/Recommended)
+		leave.status = "Cancelled"
 		leave.cancel()
 	else:
-		leave.save()
+		# Employee's own pre-start cancel — the workflow models this as Withdrawn
+		# (Cancelled is only reachable from Approved, by HR Manager). See permlevel
+		# note in apply_leave for why ignore_permissions.
+		leave.status = "Withdrawn"
+		leave.save(ignore_permissions=True)
 	return {"name": leave.name, "status": leave.status}
 
 
@@ -144,11 +157,9 @@ def get_payslip_pdf(name):
 		frappe.throw(_("Payslip not found"))
 	_assert_owns(employee)
 
-	from frappe.utils.pdf import get_pdf
-	from frappe.www.printview import get_html
-
-	html = get_html("Salary Slip", name, print_format="Municipal Payslip")
-	pdf_content = get_pdf(html)
+	pdf_content = frappe.get_print(
+		"Salary Slip", name, print_format="Municipal Payslip", as_pdf=True
+	)
 	return {"filename": f"{name}.pdf", "content_base64": base64.b64encode(pdf_content).decode()}
 
 

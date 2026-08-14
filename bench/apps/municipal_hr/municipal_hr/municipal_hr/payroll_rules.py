@@ -30,6 +30,10 @@ def assign_structure(employee_name):
 	if basic is None:
 		frappe.throw(_("No Pay Matrix Cell found for {0}").format(cell_name))
 
+	# Snapshot rates onto the assignment: the salary slip formula sandbox can only
+	# read plain fields (assignment + slip + employee), never Settings or frappe.*.
+	settings = get_settings()
+	projected_gross = basic * (1 + (settings.da_rate_pct or 0) / 100)
 	assignment = frappe.get_doc(
 		{
 			"doctype": "Salary Structure Assignment",
@@ -38,6 +42,13 @@ def assign_structure(employee_name):
 			"from_date": today(),
 			"base": basic,
 			"company": employee.company,
+			"custom_da_rate_pct": settings.da_rate_pct,
+			"custom_hra_pct": settings.hra_class_pct,
+			"custom_gpf_pct": settings.gpf_min_pct,
+			"custom_nps_emp_pct": settings.nps_employee_pct,
+			"custom_nps_er_pct": settings.nps_employer_pct,
+			"custom_pt_amount": pt_slab(projected_gross),
+			"custom_pt_feb_amount": pt_slab(projected_gross, month=2),
 		}
 	)
 	assignment.insert(ignore_permissions=True)

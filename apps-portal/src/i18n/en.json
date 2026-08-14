@@ -16,8 +16,15 @@
 		"submit": "Sign in",
 		"error": "Invalid username or password"
 	},
+	"nav": {
+		"home": "Home",
+		"leave": "Leave",
+		"payslips": "Payslips",
+		"profile": "Profile"
+	},
 	"dashboard": {
 		"greeting": "Hello, {name}!",
+		"quickActions": "Quick Actions",
 		"leaveBalance": "Leave Balance",
 		"pendingApprovals": "Pending Approvals",
 		"lastPayslip": "Last Payslip",
@@ -33,6 +40,8 @@
 		"toDate": "To Date",
 		"reason": "Reason",
 		"status": "Status",
+		"draft": "Draft",
+		"withdrawn": "Withdrawn",
 		"applied": "Applied",
 		"recommended": "Recommended",
 		"approved": "Approved",

@@ -1,0 +1,32 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "bench",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "export PATH=\"$HOME/Library/Python/3.9/bin:/opt/homebrew/bin:$PATH\"; cd bench && bench start"
+      ],
+      "port": 8000
+    },
+    {
+      "name": "portal",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd apps-portal && npm run dev"
+      ],
+      "port": 3000
+    },
+    {
+      "name": "portal-3001",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd apps-portal && npm run dev -- -p 3001"
+      ],
+      "port": 3001
+    }
+  ]
+}

@@ -16,8 +16,15 @@
 		"submit": "लॉगिन करा",
 		"error": "अवैध युजरनेम किंवा पासवर्ड"
 	},
+	"nav": {
+		"home": "मुख्यपृष्ठ",
+		"leave": "रजा",
+		"payslips": "वेतन",
+		"profile": "प्रोफाइल"
+	},
 	"dashboard": {
 		"greeting": "नमस्कार, {name}!",
+		"quickActions": "जलद कृती",
 		"leaveBalance": "रजा शिल्लक",
 		"pendingApprovals": "प्रलंबित मंजुरी",
 		"lastPayslip": "मागील वेतन चिठ्ठी",
@@ -33,6 +40,8 @@
 		"toDate": "पर्यंत तारीख",
 		"reason": "कारण",
 		"status": "स्थिती",
+		"draft": "मसुदा",
+		"withdrawn": "मागे घेतले",
 		"applied": "अर्ज केला",
 		"recommended": "शिफारस केली",
 		"approved": "मंजूर",

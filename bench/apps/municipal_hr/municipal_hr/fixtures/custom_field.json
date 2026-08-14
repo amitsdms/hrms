@@ -102,6 +102,81 @@
  },
  {
   "doctype": "Custom Field",
+  "name": "Salary Structure Assignment-custom_rates_section",
+  "dt": "Salary Structure Assignment",
+  "fieldname": "custom_rates_section",
+  "label": "Municipal Rates (snapshot from Municipal HR Settings)",
+  "fieldtype": "Section Break",
+  "insert_after": "base",
+  "collapsible": 1
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Salary Structure Assignment-custom_da_rate_pct",
+  "dt": "Salary Structure Assignment",
+  "fieldname": "custom_da_rate_pct",
+  "label": "DA Rate (%)",
+  "fieldtype": "Percent",
+  "insert_after": "custom_rates_section",
+  "description": "Snapshotted from Municipal HR Settings by assign_structure() — salary slip formulas can only read plain fields, not Settings"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Salary Structure Assignment-custom_hra_pct",
+  "dt": "Salary Structure Assignment",
+  "fieldname": "custom_hra_pct",
+  "label": "HRA (%)",
+  "fieldtype": "Percent",
+  "insert_after": "custom_da_rate_pct"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Salary Structure Assignment-custom_gpf_pct",
+  "dt": "Salary Structure Assignment",
+  "fieldname": "custom_gpf_pct",
+  "label": "GPF (%)",
+  "fieldtype": "Percent",
+  "insert_after": "custom_hra_pct"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Salary Structure Assignment-custom_nps_emp_pct",
+  "dt": "Salary Structure Assignment",
+  "fieldname": "custom_nps_emp_pct",
+  "label": "NPS Employee (%)",
+  "fieldtype": "Percent",
+  "insert_after": "custom_gpf_pct"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Salary Structure Assignment-custom_nps_er_pct",
+  "dt": "Salary Structure Assignment",
+  "fieldname": "custom_nps_er_pct",
+  "label": "NPS Employer (%)",
+  "fieldtype": "Percent",
+  "insert_after": "custom_nps_emp_pct"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Salary Structure Assignment-custom_pt_amount",
+  "dt": "Salary Structure Assignment",
+  "fieldname": "custom_pt_amount",
+  "label": "PT Monthly Amount",
+  "fieldtype": "Currency",
+  "insert_after": "custom_nps_er_pct",
+  "description": "Resolved from the PT slab in Municipal HR Settings against projected gross"
+ },
+ {
+  "doctype": "Custom Field",
+  "name": "Salary Structure Assignment-custom_pt_feb_amount",
+  "dt": "Salary Structure Assignment",
+  "fieldname": "custom_pt_feb_amount",
+  "label": "PT February Amount",
+  "fieldtype": "Currency",
+  "insert_after": "custom_pt_amount"
+ },
+ {
+  "doctype": "Custom Field",
   "name": "Leave Ledger Entry-custom_marker",
   "dt": "Leave Ledger Entry",
   "fieldname": "custom_marker",

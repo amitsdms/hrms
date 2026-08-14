@@ -5,8 +5,9 @@
   "salary_component": "Basic",
   "salary_component_abbr": "BASIC",
   "type": "Earning",
-  "amount_based_on_formula": 0,
-  "depends_on_payment_days": 1
+  "amount_based_on_formula": 1,
+  "depends_on_payment_days": 1,
+  "formula": "base"
  },
  {
   "doctype": "Salary Component",
@@ -15,7 +16,7 @@
   "salary_component_abbr": "DA",
   "type": "Earning",
   "amount_based_on_formula": 1,
-  "formula": "base * frappe.get_cached_doc('Municipal HR Settings').da_rate_pct / 100",
+  "formula": "base * custom_da_rate_pct / 100",
   "depends_on_payment_days": 1
  },
  {
@@ -25,7 +26,7 @@
   "salary_component_abbr": "HRA",
   "type": "Earning",
   "amount_based_on_formula": 1,
-  "formula": "base * frappe.get_cached_doc('Municipal HR Settings').hra_class_pct / 100",
+  "formula": "base * custom_hra_pct / 100",
   "depends_on_payment_days": 1
  },
  {
@@ -53,7 +54,7 @@
   "salary_component_abbr": "GPFD",
   "type": "Deduction",
   "amount_based_on_formula": 1,
-  "formula": "base * (employee.custom_gpf_or_nps == 'GPF') * frappe.get_cached_doc('Municipal HR Settings').gpf_min_pct / 100",
+  "formula": "base * (custom_gpf_or_nps == 'GPF') * custom_gpf_pct / 100",
   "depends_on_payment_days": 1
  },
  {
@@ -63,7 +64,7 @@
   "salary_component_abbr": "NPS_EMP",
   "type": "Deduction",
   "amount_based_on_formula": 1,
-  "formula": "(base + DA) * (employee.custom_gpf_or_nps == 'NPS') * frappe.get_cached_doc('Municipal HR Settings').nps_employee_pct / 100",
+  "formula": "(base + DA) * (custom_gpf_or_nps == 'NPS') * custom_nps_emp_pct / 100",
   "depends_on_payment_days": 0
  },
  {
@@ -75,7 +76,7 @@
   "statistical_component": 1,
   "do_not_include_in_total": 1,
   "amount_based_on_formula": 1,
-  "formula": "(base + DA) * (employee.custom_gpf_or_nps == 'NPS') * frappe.get_cached_doc('Municipal HR Settings').nps_employer_pct / 100",
+  "formula": "(base + DA) * (custom_gpf_or_nps == 'NPS') * custom_nps_er_pct / 100",
   "depends_on_payment_days": 0
  },
  {
@@ -85,7 +86,7 @@
   "salary_component_abbr": "PT",
   "type": "Deduction",
   "amount_based_on_formula": 1,
-  "formula": "municipal_hr.municipal_hr.payroll_rules.pt_slab(base + DA, month)",
+  "formula": "custom_pt_feb_amount if getdate(start_date).month == 2 else custom_pt_amount",
   "depends_on_payment_days": 0
  },
  {
